@@ -64,7 +64,7 @@ jobs:
         run: pnpm test:coverage
 
       - name: Coverage report
-        uses: davelosert/vitest-coverage-report-action@3c50566c523e04813df28de8f7c48dd97d663f1c # v2
+        uses: davelosert/vitest-coverage-report-action@3c054a2d2e2ca45446417ad5d6d5eb33092af8f1 # v2
         if: always()
         with:
           json-summary-path: coverage/coverage-summary.json
